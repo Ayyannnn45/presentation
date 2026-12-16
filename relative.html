@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Position Relative</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+        h1, h2 {
+            text-align: center;
+            font-family: "Poppins", sans-serif;
+            font-weight: 500;
+            font-style: normal;
+        }
+
+        .relative-parent {
+            border: 2px solid black;
+            background-color: rgb(119, 88, 48);
+            height: 60vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            width: 95vw;
+            justify-self: center;
+            position: relative;
+        }
+
+        .relative-child {
+            position: absolute;
+            background-color: rgb(190, 130, 38);
+            height: 50vh;
+            width: 90vw;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>This is relative</h1>
+    <h2>position: relative 2 kaam ke liye use hota hai. Pehla, element ko apni original jagah
+                    se thora move karne ke liye. Dusra, apne andar wale absolute child ke liye parent / anchor banne ke
+                    liye. Ye apni purani jagah reserve rakhta hai, uski jagah koi aur nahi leta</h2>
+    <div class="relative-parent">
+        <div class="relative-child"></div>
+    </div>
+</body>
+
+</html>

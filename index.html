@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Position</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="parent-css-position  css-position">
+        <a href="#112231">
+            <div class="child-css-position  css-position-child">
+                <p id="first-p">position ka matlab ye hai ke tumhara element apni jagah par kaise bethega. Kya wo apni
+                    normal jagah par hi rahega, kya wo wahan se thora sa hil jayega, ya phir screen ke saath aise chipak
+                    jayega ke scroll karne par bhi na hile.</p>
+            </div>
+        </a>
+    </div>
+    <div class="static-parent-css-position  css-position">
+        <a href="static.html"><button>Click Here</button></a>
+            <div class="static-child-css-position  css-position-child">
+                <p id="static-p">position: static ek normal position hai. Ye har element par by default lagi hoti hai. Is par top / left / right / bottom kaam nahi karte..</p>
+            </div>
+        
+    </div>
+    <div class="relative-css-position  css-position">
+        <a href="relative.html"><button>Click Here</button></a>
+            <div class="relative-child-css-position  css-position-child">
+                <p id="relative-p">position: relative 2 kaam ke liye use hota hai. Pehla, element ko apni original jagah
+                    se thora move karne ke liye. Dusra, apne andar wale absolute child ke liye parent / anchor banne ke
+                    liye. Ye apni purani jagah reserve rakhta hai, uski jagah koi aur nahi leta.</p>
+            </div>
+    </div>
+    <div class="aboslute-css-position  css-position">
+        <a href="absolute.html"><button>Click Here</button></a>
+            <div class="absolute-child-css-position  css-position-child">
+                <p id="absolute-p">Jis element par absolute lagao ge wo apne nearest positioned parent ka child ban jata
+                    hai, bas us parent par static ke ilawa koi bhi position lagi honi chahiye. Agar parent ko relative
+                    diya hai to child parent ke hisab se move karega, aur agar koi positioned parent nahi hai to ye
+                    poori body ke hisab se move karega.</p>
+            </div>
+    </div>
+    <div class="fixed-parent-css-position  css-position">
+        <a href="fixed.html"><button>Click Here</button></a>
+            <div class="fixed-child-css-position  css-position-child">
+                <p id="fixed-p">position: fixed bolta hai ye jagah meri hai, isko koi nahi le sakta. Page scroll karne
+                    par bhi ye screen par wahin chipka rehta hai.</p>
+            </div>
+    </div>
+    <div class="sticky-parent-css-position  css-position">
+        <a href="sticky.html"><button>Click Here</button></a>
+            <div class="sticky-child-css-position  css-position-child">
+                <p id="sticky-p">position: sticky bolta hai jab tak scroll nahi kar rahe, tab tak meri jagah yahi hai.
+                    Jaise hi scroll kar ke wo top wali jagah par pohnchta hai, wo fixed ki tarah tumhare saath chipak
+                    kar chalne lagta hai.</p>
+            </div>
+    </div>
+
+    <script src="Index.js"></script>
+</body>
+
+</html>

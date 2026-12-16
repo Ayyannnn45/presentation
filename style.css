@@ -1,0 +1,109 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+
+.poppins-medium {
+    font-family: "Poppins", sans-serif;
+    font-weight: 500;
+    font-style: normal;
+}
+a{
+    text-decoration: none;
+    color: white;
+    width: 99%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+button{
+    padding: 10px 30px;
+    font-size: 20px;
+    font-family: "Poppins", sans-serif;
+    font-weight: 500;
+    font-style: normal;
+}
+
+.css-position {
+    border: 2px solid black;
+    margin: 20px;
+    height: 60vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 95vw;
+}
+
+.css-position-child {
+    border: 2px solid black;
+    margin: 20px;
+    height: 50vh;
+    width: 95%;
+    font-family: "Poppins", sans-serif;
+    font-weight: 500;
+    font-style: normal;
+    color: white;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+
+.css-position-child  p{
+    
+    width: 40%;
+}
+
+.parent-css-position {
+    background-color: #e0cfad;
+}
+
+.child-css-position {
+    background-color: #746591;
+}
+
+
+
+.static-parent-css-position{
+    background-color: rgb(173, 85, 58);
+    display: flex;
+    flex-direction: column;
+}
+.static-child-css-position{
+    background-color: rgb(77, 21, 4);
+}
+
+
+.relative-css-position{
+    background-color: rgb(119, 88, 48);
+}
+
+.relative-child-css-position{
+    background-color: rgb(190, 130, 38);
+}
+
+.aboslute-css-position{
+    background-color: #435f24;
+}
+
+.absolute-child-css-position{
+    background-color: rgb(204, 204, 152);
+}
+
+.fixed-parent-css-position{
+    background-color: #59a87a;
+}
+
+.fixed-child-css-position{
+    background-color: #2d6863;
+}
+
+.sticky-parent-css-position{
+    background-color: #232b58;
+}
+
+.sticky-child-css-position{
+    background-color: #3d4a97;
+} 
